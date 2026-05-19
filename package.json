@@ -1,0 +1,21 @@
+{
+  "name": "market-hub-7d2f9",
+  "version": "1.0.0",
+  "description": "A high-performance marketplace engine.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "npx tailwindcss build my_app/static/my_app/src/tw.css -o my_app/static/my_app/styles.css",
+    "start": "python3 core_engine.py runserver"
+  },
+  "keywords": [
+    "marketplace",
+    "django",
+    "tailwind"
+  ],
+  "author": "Zachary",
+  "license": "Private",
+  "dependencies": {
+    "tailwindcss": "^2.2.16"
+  }
+}
